@@ -27,3 +27,6 @@ dist-ssr
 public/fonts/*/*
 public/*.*
 !public/fonts/RoGSans/font.css
+!public/fonts/StandardRound/font.css
+!public/fonts/StandardRound/77StandardRound-Bold.woff2
+!public/fonts/StandardRound/LICENSE.md

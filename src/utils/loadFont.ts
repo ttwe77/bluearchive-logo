@@ -8,9 +8,6 @@ export default async (content: string = 'A') => {
   // );
   // const loadingSwitch = document.querySelector('#loading-switch') as HTMLInputElement;
   // loadingSwitch.checked = true;
-  await document.fonts.load(
-    `${settings.fontSize}px RoGSanSrfStd-Bd, GlowSansSC-Normal-Heavy_diff`,
-    content
-  );
+  await document.fonts.load(`${settings.fontSize}px StandardRound`, content);
   // loadingSwitch.checked = false;
 };

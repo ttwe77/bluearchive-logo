@@ -4,9 +4,7 @@ A logo generator using canvas & Vanilla js.
 
 ## Used Fonts
 
-* [RoG2サンセリフStd B](https://www.morisawa.co.jp/fonts/specimen/1646) (Modded)
-
-* [Wêlai Glow Sans Heavy](https://github.com/welai/glow-sans)
+* [77 Standard Round Bold](public/fonts/StandardRound/77StandardRound-Bold.woff2) — a modified version of WenYuan Rounded SC (文渊圆体), licensed under SIL Open Font License 1.1. See [LICENSE.md](public/fonts/StandardRound/LICENSE.md).
 
 ## Todo
 
